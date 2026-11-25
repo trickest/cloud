@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "54.54.5.32","ap-east-2.transfer.aws.a2z.com","","","","","ap-east-2.transfer.aws.a2z.com","","false"
 "54.54.4.192","kube-apiserver","","","","","047b5284dbfa70cd92ce8cebab4c5d4e.sk1.ap-east-2.eks.amazonaws.com|ip-172-16-174-243.ap-east-2.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.0.147.196|172.16.174.243","false"
 "54.54.4.141","kube-apiserver","","","","","02c61af5927ae7af62b2c5ca6a6b0245.gr7.ap-east-2.eks.amazonaws.com|ip-172-16-57-205.ap-east-2.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.83.6.218|172.16.57.205","false"

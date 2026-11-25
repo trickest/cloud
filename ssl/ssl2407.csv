@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "52.67.227.64","az0.network-firewall-fips.sa-east-1.amazonaws.com","","","","","az0.network-firewall-fips.sa-east-1.amazonaws.com|*.network-firewall.sa-east-1.vpce.amazonaws.com|network-firewall-fips.sa-east-1.amazonaws.com","","false"
 "52.67.227.83","lessonai.app.br","","","","","lessonai.app.br|*.lessonai.app.br","","false"
 "52.67.227.85","*.progambling.bet","","","","","*.progambling.bet","","false"

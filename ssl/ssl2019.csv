@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "15.232.140.54","kube-apiserver","","","","","1d312b31b6bdc045899c3efa56850383.sk1.ap-southeast-3.eks.amazonaws.com|ip-10-0-173-56.ap-southeast-3.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","10.100.0.1|192.168.56.212|10.0.173.56","false"
 "15.232.140.60","yourhappierself.com","","","","","yourhappierself.com","","false"
 "15.232.140.65","*.pendanaan.com","","","","","*.pendanaan.com","","false"

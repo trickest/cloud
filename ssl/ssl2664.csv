@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "100.49.94.171","courses.boatus.org","","","","","courses.boatus.org","","false"
 "100.49.94.181","*.stg.splunkcloud.com","Splunk LLC","US","San Francisco","California","*.stg.splunkcloud.com|stg.splunkcloud.com","","false"
 "100.49.94.186","*.dynamic.orm.datarobot.com","","","","","*.dynamic.orm.datarobot.com","","false"

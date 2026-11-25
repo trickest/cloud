@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "54.160.224.4","*.partanalytics.com","","","","","*.partanalytics.com|partanalytics.com","","false"
 "54.160.224.10","mcp.ramp-us-east-1.scanner.dev","","","","","mcp.ramp-us-east-1.scanner.dev","","false"
 "54.160.224.11","*.lightkeeperhq.com","","","","","*.lightkeeperhq.com","","false"

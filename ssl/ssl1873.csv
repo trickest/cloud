@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "52.193.78.40","*.jtb.co.jp","JTB Corp.","JP","Minato-ku","Tokyo","*.jtb.co.jp|jtb.co.jp","","false"
 "52.193.78.45","studio-bridge.me","","","","","studio-bridge.me|*.studio-bridge.me","","false"
 "52.193.78.56","stg.miraitranslator.com","","","","","stg.miraitranslator.com|*.stg.miraitranslator.com","","false"

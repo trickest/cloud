@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "3.220.197.226","ripleytech.io","","","","","ripleytech.io|*.ripleytech.io","","false"
 "3.220.197.234","kube-apiserver","","","","","b225940fbdcf1a0ffa67205b24a214cb.gr7.us-east-1.eks.amazonaws.com|ip-172-16-51-27.ec2.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.12.3.155|172.16.51.27","false"
 "3.220.197.237","*.ingersollrand.com","","","","","*.ingersollrand.com|ingersollrand.com","","false"

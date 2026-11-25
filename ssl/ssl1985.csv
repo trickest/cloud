@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "54.205.100.36","kube-apiserver","","","","","3e5840973532109c676d386d142f1780.gr7.us-east-1.eks.amazonaws.com|ip-10-0-120-185.ec2.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","10.100.0.1|192.168.35.247|10.0.120.185","false"
 "54.205.100.21","*.wpengine.com","","","","","*.wpengine.com|wpengine.com","","false"
 "54.205.100.41","*.eq67m8kbl6hno.us-east-1.cs.amazonlightsail.com","","","","","*.eq67m8kbl6hno.us-east-1.cs.amazonlightsail.com","","false"

@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "35.155.54.174","*.us-west-2.es.amazonaws.com","","","","","*.us-west-2.es.amazonaws.com|*.cell-01.us-west-2.es.amazonaws.com","","false"
 "35.155.54.186","kube-apiserver","","","","","710b89a159e727f8a88e56510e93aed0.gr7.us-west-2.eks.amazonaws.com|ip-172-16-108-203.us-west-2.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.20.56.198|172.16.108.203","false"
 "35.155.54.179","accps.cell-2.gamma.us-west-2.nonprod.connect.aws.a2z.com","","","","","accps.cell-2.gamma.us-west-2.nonprod.connect.aws.a2z.com|*.accps.cell-2.gamma.us-west-2.nonprod.connect.aws.a2z.com","","false"

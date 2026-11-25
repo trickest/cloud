@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "3.216.111.85","kube-apiserver","","","","","431b72aa78b5a66f52c34b465e8d1ebd.sk1.us-east-1.eks.amazonaws.com|ip-172-16-35-49.ec2.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.182.25.167|172.16.35.49","false"
 "3.216.111.90","ripple.prelim.dishtechbeta.us","","","","","ripple.prelim.dishtechbeta.us|vortex-management.prelim.dishtechbeta.us|vortex.prelim.dishtechbeta.us","","false"
 "3.216.111.98","learning.hubspot.seismic.com","","","","","learning.hubspot.seismic.com","","false"

@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "15.233.13.96","kube-apiserver","","","","","931c0c76fc9b33bae6e6b36c98a9a874.gr7.eks-cluster.ap-southeast-3.api.aws|ip-10-0-119-88.ap-southeast-3.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","fdc5:adca:6d10::1|2406:da19:ee2:1704:a4c8:c852:d18f:bf4f|169.254.1.2|10.0.119.88","false"
 "15.233.13.69","www.elbnefario.com","","","","","www.elbnefario.com","","true"
 "15.233.13.120","*.messaging.solace.cloud","Solace Corporation","CA","Kanata","Ontario","*.messaging.solace.cloud","","false"

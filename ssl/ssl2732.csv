@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "100.24.201.166","kube-apiserver","","","","","e3ce0e18bc770a522228c9821a4b48fe.yl4.eks-cluster.us-east-1.api.aws|ip-172-16-45-51.ec2.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","fd48:7fca:c6a::1|2600:1f18:fa:c63a::13ff|172.16.45.51","false"
 "100.24.201.169","myhr.nbcuni.com","NBCUniversal, LLC","US","New York","New York","myhr.nbcuni.com|myhr-desktop.nbcuni.com|myhr-liveorg.nbcuni.com|myhr-metadata.nbcuni.com|myhr-reporting.nbcuni.com|myhr-uma.nbcuni.com","","false"
 "100.24.201.175","curtain-1.com","Curtain","US","Tacoma","WA","","","true"

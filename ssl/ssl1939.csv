@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "184.192.91.133","*.ayga.com.br","","","","","*.ayga.com.br|dots-api-stg.ayga.com.br|*.dots.ayga.com.br|*.flowen.ayga.com.br|dots-api-dev.ayga.com.br|*.flowen-api.ayga.com.br|*.dots-api.ayga.com.br","","false"
 "184.192.91.135","referrals-portal.production.svc.elemy.com","","","","","referrals-portal.production.svc.elemy.com","","false"
 "184.192.91.155","railapi.com","","","","","railapi.com|*.railapi.com","","false"

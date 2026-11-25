@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "18.176.144.130","*.ap-northeast-1.es.amazonaws.com","","","","","*.ap-northeast-1.es.amazonaws.com|*.cell-01.ap-northeast-1.es.amazonaws.com","","false"
 "18.176.144.138","kube-apiserver","","","","","6b20c9229151ae20a3f3657e4bd3536f.gr7.ap-northeast-1.eks.amazonaws.com|ip-172-16-32-168.ap-northeast-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.51.65.147|172.16.32.168","false"
 "18.176.144.140","stg.mopo.jp","","","","","stg.mopo.jp|*.af.stg.mopo.jp|*.afte.stg.mopo.jp|*.stg.mopo.jp","","false"

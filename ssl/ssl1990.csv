@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "3.141.59.55","*.fsp-board.com","","","","","*.fsp-board.com|fsp-board.com","","false"
 "3.141.59.58","*.atlanticbeveragedistributors.com","","","","","*.atlanticbeveragedistributors.com","","false"
 "3.141.59.57","kube-apiserver","","","","","4dc09109fe365851adfafe98260720d7.gr7.us-east-2.eks.amazonaws.com|ip-172-16-98-236.us-east-2.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.0.138.15|172.16.98.236","false"

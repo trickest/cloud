@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "100.28.58.81","learn.5f7644cd44270.use1.prod-02.core.blackboard.com","","","","","learn.5f7644cd44270.use1.prod-02.core.blackboard.com|*.blackboard.com","","false"
 "100.28.58.87","Kubernetes Ingress Controller Fake Certificate","Acme Co","","","","ingress.local","","true"
 "100.28.58.88","kube-apiserver","","","","","257dbed9d2f92974f9260afc261ebe15.gr7.us-east-1.eks.amazonaws.com|ip-172-16-123-60.ec2.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.0.205.105|172.16.123.60","false"

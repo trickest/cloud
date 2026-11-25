@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "160.1.168.172","kube-apiserver","","","","","3663e14b06b2c45f717034a26b5bb0d6.sk1.us-gov-west-1.eks.amazonaws.com|ip-172-16-62-36.us-gov-west-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.0.109.149|172.16.62.36","false"
 "160.1.167.246","sftc.dmv.ca.gov","State of California","US","","California","sftc.dmv.ca.gov|www.sftc.dmv.ca.gov","","false"
 "160.1.168.192","*.teleport.scalegov.com","","","","","*.teleport.scalegov.com","","false"

@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "54.190.49.181","kube-apiserver","","","","","020f849a1785f4cfe96ed06e6ec52207.gr7.us-west-2.eks.amazonaws.com|ip-172-16-49-13.us-west-2.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.95.197.42|172.16.49.13","false"
 "54.190.49.234","*.ek9c261022aug.us-west-2.cs.amazonlightsail.com","","","","","*.ek9c261022aug.us-west-2.cs.amazonlightsail.com","","false"
 "54.190.50.24","*.vaultdev.com","Veeva Systems Inc.","US","Pleasanton","California","*.vaultdev.com","","false"

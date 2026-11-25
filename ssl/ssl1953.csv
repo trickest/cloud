@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "184.194.146.157","dakimakuri.com","","","","","dakimakuri.com|*.dakimakuri.com|*.dev.dakimakuri.com|dev.dakimakuri.com","","false"
 "184.194.146.159","avsos.net","","","","","avsos.net|*.avsos.net","","false"
 "184.194.146.160","kube-apiserver","","","","","358e9dcabc6f9e873f0f57b9e811adba.gr7.us-east-1.eks.amazonaws.com|ip-172-16-32-134.ec2.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.21.89.247|172.16.32.134","false"

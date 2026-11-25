@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "15.156.213.122","rds.ca-central-1.amazonaws.com","","","","","rds.ca-central-1.amazonaws.com|rds-fips.ca-central-1.api.aws|rds.ca-central-1.api.aws|*.rds-fips.ca-central-1.vpce.amazonaws.com|rds-fips.ca-central-1.amazonaws.com|*.rds.ca-central-1.vpce.amazonaws.com|ca-central-1.rds.amazonaws.com","","false"
 "15.156.213.46","vmaproxy.yul.aws-border.com","Amazon.com Inc.","US","Seattle","Washington","vmaproxy.yul.aws-border.com|vmaproxy-onebox.yul.amazon.com|vmaproxy.ca-central-1.amazonaws.com","","false"
 "15.156.213.96","stats-service.redshift-console.ca-central-1.amazonaws.com","","","","","stats-service.redshift-console.ca-central-1.amazonaws.com","","false"

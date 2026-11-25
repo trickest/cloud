@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "100.27.99.3","meetings-chime.us-east-1.amazonaws.com","","","","","meetings-chime.us-east-1.amazonaws.com|meetings-chime-fips.us-east-1.amazonaws.com","","false"
 "100.27.99.11","*.us-east-1.osis.amazonaws.com","","","","","*.us-east-1.osis.amazonaws.com|*.osis.us-east-1.vpce.amazonaws.com","","false"
 "100.27.99.15","*.o3n.io","","","","","*.o3n.io|o3n.io","","false"

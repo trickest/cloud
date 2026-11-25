@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "3.8.254.123","842657583800.eu-west-2.gms.rds.a2z.com","","","","","842657583800.eu-west-2.gms.rds.a2z.com","","false"
 "3.8.254.139","dev-model.affiniti.ai","","","","","dev-model.affiniti.ai","","false"
 "3.8.254.136","verovian.vision","","","","","app.verovian.dental|app.verovian.vet|app.verovian.vision|verovian.dental|verovian.vet|verovian.vision|www.verovian.dental|www.verovian.vet|www.verovian.vision","","false"

@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "98.130.9.217","kube-apiserver","","","","","5a2dcd687460beddc3755b7e69c7b558.yl4.ap-south-2.eks.amazonaws.com|ip-172-16-111-247.ap-south-2.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.60.8.14|172.16.111.247","false"
 "98.130.9.59","optin6.metering.ap-south-2.sandbox.alameda.aws.dev","","","","","optin6.metering.ap-south-2.sandbox.alameda.aws.dev","","false"
 "98.130.9.213","lambda.ap-south-2.amazonaws.com","","","","","lambda.ap-south-2.amazonaws.com|*.lambda.ap-south-2.vpce.amazonaws.com","","false"

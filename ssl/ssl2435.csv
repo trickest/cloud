@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "13.223.126.242","*.nyuniversity.splunkcloud.com","Splunk LLC","US","San Francisco","California","*.nyuniversity.splunkcloud.com|nyuniversity.splunkcloud.com|*.pvt.nyuniversity.splunkcloud.com|http-inputs-nyuniversity.splunkcloud.com|*.http-inputs-nyuniversity.splunkcloud.com|akamai-inputs-nyuniversity.splunkcloud.com|*.akamai-inputs-nyuniversity.splunkcloud.com|http-inputs-ack-nyuniversity.splunkcloud.com|*.http-inputs-ack-nyuniversity.splunkcloud.com|http-inputs-firehose-nyuniversity.splunkcloud.com|*.http-inputs-firehose-nyuniversity.splunkcloud.com|es-nyuniversity.splunkcloud.com|*.es-nyuniversity.splunkcloud.com|pvt.nyuniversity.splunkcloud.com","","false"
 "13.223.127.3","bugs.nvirse.com","","","","","bugs.nvirse.com","","false"
 "13.223.127.8","sandbox.hippocraticdev.com","","","","","sandbox.hippocraticdev.com|*.sandbox.hippocraticdev.com","","false"

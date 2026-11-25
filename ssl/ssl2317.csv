@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "3.21.59.8","kube-apiserver","","","","","af610784664721655db523c1f960c990.gr7.us-east-2.eks.amazonaws.com|ip-172-16-126-142.us-east-2.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.162.149.111|172.16.126.142","false"
 "3.21.59.16","avmtoolkit.ipac.caltech.edu","California Institute of Technology","US","","California","avmtoolkit.ipac.caltech.edu|avm.ipac.caltech.edu","","false"
 "3.21.59.20","staging.optionsmedicalweightloss.com","","","","","staging.optionsmedicalweightloss.com","","false"

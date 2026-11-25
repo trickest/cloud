@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "35.75.143.100","*.salesgram.jp","","","","","*.salesgram.jp","","false"
 "35.75.143.102","*.satr.jp","","","","","*.satr.jp","","false"
 "35.75.143.106","*.nehm20mirvtti.ap-northeast-1.cs.amazonlightsail.com","","","","","*.nehm20mirvtti.ap-northeast-1.cs.amazonlightsail.com","","false"

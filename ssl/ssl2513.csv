@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "3.35.107.181","kube-apiserver","","","","","018d9db408da9ec86b71418cc7ada3d9.gr7.ap-northeast-2.eks.amazonaws.com|ip-172-16-46-56.ap-northeast-2.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.6.79.192|172.16.46.56","false"
 "3.35.107.186","Kubernetes Ingress Controller Fake Certificate","Acme Co","","","","ingress.local","","true"
 "3.35.107.195","onayami-bukken.jp","","","","","onayami-bukken.jp","","false"

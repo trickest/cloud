@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "52.53.81.122","kube-apiserver","","","","","10146f04eeee4ec14452a00238a76eac.gr7.us-west-1.eks.amazonaws.com|ip-10-0-54-101.us-west-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","10.100.0.1|192.168.104.73|10.0.54.101","false"
 "52.53.81.120","*.3dexperience.3ds.com","Dassault Systemes","FR","","Yvelines","*.3dexperience.3ds.com","","false"
 "52.53.81.115","search.dxc.backupta.app","","","","","search.dxc.backupta.app","","false"

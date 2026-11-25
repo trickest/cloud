@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "108.128.120.106","*.sctlab.io","","","","","*.sctlab.io","","false"
 "108.128.120.113","cloud.sustainable-pipelines.com","","","","","cloud.sustainable-pipelines.com","","false"
 "108.128.120.109","kube-apiserver","","","","","f8d904ab2c5cb8ebcad7ab4886b69d43.gr7.eu-west-1.eks.amazonaws.com|ip-172-16-48-191.eu-west-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.123.14.148|172.16.48.191","false"

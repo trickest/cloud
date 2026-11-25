@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "52.40.98.247","kube-apiserver","","","","","f23fdf8f2bc205baa01068c039bbdca2.sk1.us-west-2.eks.amazonaws.com|ip-172-16-121-48.us-west-2.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.138.238.215|172.16.121.48","false"
 "52.40.98.251","asuorchard.asu.edu","","","","","asuorchard.asu.edu|*.asuorchard.asu.edu","","false"
 "52.40.98.250","*.pitpatfitness.com","","","","","*.pitpatfitness.com|pitpatfitness.com","","false"

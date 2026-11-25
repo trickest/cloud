@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "54.205.7.137","cqai.app.t-mobile.com","T-Mobile USA, Inc.","US","Bellevue","WA","cqai-mon.app.t-mobile.com|cqai.app.t-mobile.com","","false"
 "54.205.7.145","kube-apiserver","","","","","7474f629159de2fd433b06390c909837.gr7.us-east-1.eks.amazonaws.com|ip-10-0-172-112.ec2.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","10.100.0.1|172.18.100.130|10.0.172.112","false"
 "54.205.7.153","54.205.7.153","","","","","54.205.7.153","","false"

@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "52.18.51.135","bsn0027990-m85e4csc.stla-aws.net","","","","","bsn0027990-m85e4csc.stla-aws.net|*.bsn0027990-m85e4csc.stla-aws.net","","false"
 "52.18.51.144","zlataralicehajic.com","","","","","zlataralicehajic.com","","false"
 "52.18.51.145","kube-apiserver","","","","","1f375c04893c57beaf0f0439ea72a8c6.gr7.eu-west-1.eks.amazonaws.com|ip-10-0-102-153.eu-west-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","10.100.0.1|172.23.14.133|10.0.102.153","false"

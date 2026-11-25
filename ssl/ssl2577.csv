@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "16.54.112.111","airways.cargojet.com","","","","","airways.cargojet.com|km.cargojet.com","","false"
 "16.54.112.117","*.ca-central-1.es.amazonaws.com","","","","","*.ca-central-1.es.amazonaws.com","","false"
 "16.54.112.114","kube-apiserver","","","","","d970ea69d0910f019f827bd7281fd119.gr7.ca-central-1.eks.amazonaws.com|ip-172-16-112-206.ca-central-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","10.100.0.1|10.6.35.198|172.16.112.206","false"

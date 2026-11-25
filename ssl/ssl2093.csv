@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "15.228.143.146","*.supabase.co","","","","","*.supabase.co|*.supabase.in","","false"
 "15.228.143.161","glue-dataplane-gamma.sa-east-1.amazonaws.com","","","","","glue-dataplane-gamma.sa-east-1.amazonaws.com","","false"
 "15.228.143.165","kube-apiserver","","","","","980b1d9a24cff711afb3f71c7903fcaa.yl4.sa-east-1.eks.amazonaws.com|ip-172-16-114-131.sa-east-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.10.129.141|172.16.114.131","false"

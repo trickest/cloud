@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "54.210.211.248","*.app.koopid.ai","","","","","*.app.koopid.ai|*.dx.dialpad.com|app.koopid.ai|dx.dialpad.com","","false"
 "54.210.211.251","*.glgresearch.com","","","","","*.glgresearch.com","","false"
 "54.210.212.2","example.com","","","","","","","true"

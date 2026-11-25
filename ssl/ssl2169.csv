@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "3.211.205.15","kube-apiserver","","","","","54b92f3f7fadd0235cf4821f8c7b74cd.gr7.us-east-1.eks.amazonaws.com|ip-172-16-166-83.ec2.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.117.135.117|172.16.166.83","false"
 "3.211.205.19","*.alpha.compute.far.ftr.amazon.dev","","","","","*.alpha.compute.far.ftr.amazon.dev|*.us-east-1.alpha.compute.far.ftr.amazon.dev","","false"
 "3.211.205.21","mf-aps-presto.use1-az3.gamma-us-east-1.athena.aws.a2z.com","","","","","mf-aps-presto.use1-az3.gamma-us-east-1.athena.aws.a2z.com","","false"

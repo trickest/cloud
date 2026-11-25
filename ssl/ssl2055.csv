@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "3.223.106.238","kube-apiserver","","","","","862fbc69d41c5a7e1c613a0e69987b5c.gr7.us-east-1.eks.amazonaws.com|ip-172-16-167-99.ec2.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.0.27.183|172.16.167.99","false"
 "3.223.106.239","CloudFlare Origin Certificate","CloudFlare, Inc.","","","","*.dimarzio.com|dimarzio.com","","false"
 "3.223.106.244","kube-apiserver","","","","","c488f47f782cdbd77b39147188a9c6c1.sk1.us-east-1.eks.amazonaws.com|ip-172-16-41-113.ec2.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.239.228.183|172.16.41.113","false"
