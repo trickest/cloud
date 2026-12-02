@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "54.89.42.46","kube-apiserver","","","","","ffac3eec572793526f2acd0a9e7c4e3a.gr7.us-east-1.eks.amazonaws.com|ip-172-16-166-150.ec2.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.0.12.101|172.16.166.150","false"
 "54.89.42.48","*.getbabyscripts.com","","","","","*.getbabyscripts.com","","false"
 "54.89.42.51","*.cloud.toptechdata.com","","","","","*.cloud.toptechdata.com|cloud.toptechdata.com","","false"

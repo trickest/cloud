@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "51.20.220.124","*.mitigram.splunkcloud.com","Splunk LLC","US","San Francisco","California","*.mitigram.splunkcloud.com|mitigram.splunkcloud.com|*.pvt.mitigram.splunkcloud.com|http-inputs-mitigram.splunkcloud.com|*.http-inputs-mitigram.splunkcloud.com|akamai-inputs-mitigram.splunkcloud.com|*.akamai-inputs-mitigram.splunkcloud.com|http-inputs-ack-mitigram.splunkcloud.com|*.http-inputs-ack-mitigram.splunkcloud.com|http-inputs-firehose-mitigram.splunkcloud.com|*.http-inputs-firehose-mitigram.splunkcloud.com|idm-mitigram.splunkcloud.com|*.idm-mitigram.splunkcloud.com|pvt.mitigram.splunkcloud.com","","false"
 "51.20.220.134","turn.tabify.org","","","","","turn.tabify.org","","false"
 "51.20.220.145","ocpp.devsc.test.power.bitv.is","","","","","ocpp.devsc.test.power.bitv.is","","false"

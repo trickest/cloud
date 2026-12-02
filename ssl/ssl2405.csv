@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "52.67.26.169","kube-apiserver","","","","","dd248b321a59474f9b81c2892aa1bfcf.yl4.sa-east-1.eks.amazonaws.com|ip-10-0-33-64.sa-east-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","10.100.0.1|192.168.34.122|10.0.33.64","false"
 "52.67.26.171","agendalotus.com.br","","","","","agendalotus.com.br","","false"
 "52.67.26.170","smgo.liftango.com","","","","","smgo.liftango.com|*.smgo.liftango.com","","false"

@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "108.132.83.37","sano-opendata.can4l.com","","","","","sano-opendata.can4l.com","","false"
 "108.132.83.43","*.witapp.it","","","","","*.witapp.it|*.devops.witapp.it|witapp.it","","false"
 "108.132.83.24","*.mopinion.com","","","","","*.mopinion.com","","false"

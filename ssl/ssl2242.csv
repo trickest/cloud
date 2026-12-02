@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "3.217.226.14","*.us-east-1.es.amazonaws.com","","","","","*.us-east-1.es.amazonaws.com","","false"
 "3.217.226.17","*.teflonline.com","","","","","*.teflonline.com","","false"
 "3.217.226.26","snuggle.upworthy.com","","","","","snuggle.upworthy.com|pisco.upworthy.com|cdn.upworthy.com|snugglestaging.upworthy.com","","false"

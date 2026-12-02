@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "15.200.60.245","teleport.scalegov.com","","","","","teleport.scalegov.com|www.teleport.scalegov.com","","false"
 "15.200.60.250","workflows.okta-gov.com","","","","","workflows.okta-gov.com|*.workflows.okta-gov.com|*.workflows-frm.okta-gov.com|workflows-frm.okta-gov.com","","false"
 "15.200.61.22","git.infra.madss-aws.com","","","","","git.infra.madss-aws.com","","false"

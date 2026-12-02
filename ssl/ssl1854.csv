@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "32.201.211.129","*.marketproof.com","","","","","*.marketproof.com","","false"
 "32.201.211.130","*.auth.dts.ninja","","","","","*.auth.dts.ninja","","false"
 "32.201.211.133","stage.qualityscore.co","","","","","stage.qualityscore.co","","false"

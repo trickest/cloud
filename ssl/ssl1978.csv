@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "3.19.89.178","kube-apiserver","","","","","1d3bcdf474201041376ead7b1e683254.gr7.us-east-2.eks.amazonaws.com|ip-172-16-103-109.us-east-2.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.13.130.253|172.16.103.109","false"
 "3.19.89.181","illinoisdelivers.net","","","","","illinoisdelivers.net|*.illinoisdelivers.net","","false"
 "3.19.89.185","*.pureblue.ai","","","","","*.pureblue.ai|pureblue.ai","","false"

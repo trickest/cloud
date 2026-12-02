@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "63.189.221.157","intra.loas.fi","","","","","intra.loas.fi|domo.loas.fi","","false"
 "63.189.221.169","shamancloud.com","","","","","*.eu1.shamancloud.com|*.eu2.shamancloud.com|*.shamancloud.com|eu1.meeting.direct|eu1.onlinehandout.com|eu2.meeting.direct|eu2.onlinehandout.com|meeting.direct|onlinehandout.com|shamancloud.com|www.meeting.direct|www.onlinehandout.com","","false"
 "63.189.221.155","*.ava-content-processor-eu-prd.wolterskluwer.cloud","","","","","*.ava-content-processor-eu-prd.wolterskluwer.cloud|*.prd.ava-content-processor-eu-prd.wolterskluwer.cloud","","false"

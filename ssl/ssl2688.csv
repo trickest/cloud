@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "3.102.241.95","ap-southeast-6.prod.service.connection-management.glue.aws.dev","","","","","ap-southeast-6.prod.service.connection-management.glue.aws.dev","","false"
 "3.102.241.94","kube-apiserver","","","","","c865e6fc2676cbcbc949cc452f7ff3f0.gr7.gamma.ap-southeast-6.clusters.wesley.amazonaws.com|ip-172-16-103-135.ap-southeast-6.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.0.111.166|172.16.103.135","false"
 "3.102.241.108","eventsv2.ap-southeast-6.amazonaws.com","","","","","eventsv2.ap-southeast-6.amazonaws.com|eventsv2.ap-southeast-6.api.aws|*.eventsv2.ap-southeast-6.amazonaws.com|*.eventsv2.ap-southeast-6.vpce.amazonaws.com|*.eventsv2.ap-southeast-6.api.aws","","false"

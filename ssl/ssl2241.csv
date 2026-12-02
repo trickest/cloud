@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "3.217.156.154","kube-apiserver","","","","","f8e70e7cd96abede751862be4ab630ab.yl4.eks-cluster.us-east-1.api.aws|ip-172-16-34-203.ec2.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","fd4a:21cd:3a23::1|2600:1f18:6f9d:e80d:6663:1ce9:468e:4bcf|172.16.34.203","false"
 "3.217.156.158","*.nvidia.net","","","","","*.nvidia.net","","false"
 "3.217.156.163","*.us-east-1.es.amazonaws.com","","","","","*.us-east-1.es.amazonaws.com|*.cell-02.us-east-1.es.amazonaws.com","","false"

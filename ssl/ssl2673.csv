@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "100.51.59.20","api.grfood.com.br","","","","","api.grfood.com.br","","false"
 "100.51.59.21","338294826111-sekn4b7-api.cloudstoragesecapp.com","","","","","338294826111-sekn4b7-api.cloudstoragesecapp.com","","false"
 "100.51.59.22","*.mysmarthq.com","","","","","*.mysmarthq.com","","false"

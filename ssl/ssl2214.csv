@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "63.190.13.20","eu.exposure-analytics.insight.rapid7.com","","","","","eu.exposure-analytics.insight.rapid7.com","","false"
 "63.190.13.21","livegenic.eu","","","","","livegenic.eu|*.livegenic.eu|*.claims.live","","false"
 "63.190.13.26","mimas.protasoftware.com","","","","","mimas.protasoftware.com","","false"

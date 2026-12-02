@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "78.13.159.235","kube-apiserver","","","","","48228576e5b6e73e9f0046b478cb9239.sk1.gamma.mx-central-1.clusters.wesley.amazonaws.com|ip-172-16-102-160.mx-central-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.0.137.4|172.16.102.160","false"
 "78.13.159.252","quepasara.mx","","","","","quepasara.mx|*.quepasara.mx","","false"
 "78.13.160.1","prod-mx-central-1.ingest.mentat.nae.aws.dev","","","","","prod-mx-central-1.ingest.mentat.nae.aws.dev","","false"

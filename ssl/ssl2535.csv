@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "100.61.158.200","kube-apiserver","","","","","122fcb50fc2a6a92e9cbd607ccd726ad.gr7.us-east-1.eks.amazonaws.com|ip-172-16-191-152.ec2.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.97.1.100|172.16.191.152","false"
 "100.61.158.203","tranehome.com","","","","","tranehome.com|www.tranehome.com","","false"
 "100.61.158.205","stablerouter.dev","","","","","stablerouter.dev","","false"

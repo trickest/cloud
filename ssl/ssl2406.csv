@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "52.67.127.189","kube-apiserver","","","","","60e9608b004fbbf15e8933a15b0a498f.yl4.sa-east-1.eks.amazonaws.com|ip-10-0-105-155.sa-east-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","10.100.0.1|100.66.3.22|10.0.105.155","false"
 "52.67.128.1","*.omni.com.br","","","","","*.omni.com.br|omni.com.br","","false"
 "52.67.128.6","prod1.telemetry.sa-east-1.skyb.alameda.aws.dev","","","","","prod1.telemetry.sa-east-1.skyb.alameda.aws.dev","","false"

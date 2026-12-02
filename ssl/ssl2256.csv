@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "18.196.206.163","kube-apiserver","","","","","095591a4271f3afb1f84d26bf832a86a.gr7.eu-central-1.eks.amazonaws.com|ip-172-16-112-77.eu-central-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.154.87.237|172.16.112.77","false"
 "18.196.206.168","api.tnf360.com","","","","","api.tnf360.com","","false"
 "18.196.206.174","argocd.tes-build-nonprod.cookidoo.vorwerk-digital.com","","","","","argocd.tes-build-nonprod.cookidoo.vorwerk-digital.com","","false"

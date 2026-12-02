@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "34.247.124.166","kube-apiserver","","","","","b109b58423f5f24f9a4e877252164621.gr7.eu-west-1.eks.amazonaws.com|ip-172-16-107-223.eu-west-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.123.21.247|172.16.107.223","false"
 "34.247.124.168","*.imaginaenergia.com","","","","","*.imaginaenergia.com|imaginaenergia.com","","false"
 "34.247.124.176","*.auraservices.cloud","","","","","*.auraservices.cloud|auraservices.cloud","","false"

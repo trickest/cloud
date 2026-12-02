@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "52.88.235.150","smore.com","","","","","smore.com|*.smore.com|*.internal.smore.com|*.app.smore.com","","false"
 "52.88.235.152","*.datgdam.dtci.segopub.engsvc.go.com","","","","","*.datgdam.dtci.segopub.engsvc.go.com","","false"
 "52.88.235.155","*.us-west-2.es.amazonaws.com","","","","","*.us-west-2.es.amazonaws.com|*.cell-01.us-west-2.es.amazonaws.com","","false"

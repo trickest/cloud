@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "184.198.4.48","device-metrics-us-2.integ.amazon.com","Amazon.com Inc.","US","Seattle","Washington","device-metrics-us-2.integ.amazon.com|device-metrics-us-2-tcp.integ.amazon.com","","false"
 "184.198.4.50","*.jsvdfn45tvfgi.us-east-1.cs.amazonlightsail.com","","","","","*.jsvdfn45tvfgi.us-east-1.cs.amazonlightsail.com","","false"
 "184.198.4.51","brainwriting.com","","","","","brainwriting.com|*.brainwriting.com","","false"

@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "52.18.210.194","prisme.vermeer.cloud","","","","","prisme.vermeer.cloud|prisme-apps.vermeer.cloud","","false"
 "52.18.210.197","wiedzawobiegu.pl","","","","","wiedzawobiegu.pl|*.wiedzawobiegu.pl","","false"
 "52.18.210.201","www.fotografiacatalunya.cat","","","","","www.fotografiacatalunya.cat","","false"

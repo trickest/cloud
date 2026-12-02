@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "100.62.17.132","sdgeccc.nicecloudsvc-stg1.com","","","","","sdgeccc.nicecloudsvc-stg1.com","","false"
 "100.62.17.135","*.vosker.com","","","","","*.vosker.com","","false"
 "100.62.17.138","research-tools.helium10.com","","","","","research-tools.helium10.com|www.research-tools.helium10.com","","false"

@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "3.140.30.180","kube-apiserver","","","","","ead07f15b4279fefcab570dd6b8bb00a.gr7.us-east-2.eks.amazonaws.com|ip-172-16-114-23.us-east-2.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.108.100.92|172.16.114.23","false"
 "3.140.30.132","impactadminpanel.com","","","","","impactadminpanel.com|*.impactadminpanel.com","","false"
 "3.140.30.152","*.prod.loftwarecloud.com","","","","","*.prod.loftwarecloud.com|prod.loftwarecloud.com","","false"

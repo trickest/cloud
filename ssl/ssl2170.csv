@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "3.101.44.48","kube-apiserver","","","","","6bc0ec02dfa473eaf7a88e85072aa9b9.yl4.us-west-1.eks.amazonaws.com|ip-172-16-107-132.us-west-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.0.227.175|172.16.107.132","false"
 "3.101.43.107","","","","","","*.a2.typesense.net|a2.typesense.net","","false"
 "3.101.44.104","us-west-1.prod.stacka-0.cholly.rekognition.aws.dev","","","","","us-west-1.prod.stacka-0.cholly.rekognition.aws.dev","","false"

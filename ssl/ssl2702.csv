@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "13.61.247.58","pipeline-service-stg.api.platform.here.com","HERE Global B.V.","NL","Eindhoven","Noord-Brabant","pipeline-service-stg.api.platform.here.com|eu-north-1-stg.pipelines.api.platform.here.com|eu-north-1-stg.pipelines.api.gw.stratus-plm-p.ops.hereapi.com|eu-north-1-int-stg.pipelines.api.gw.stratus-plm-p.ops.in.hereapi.com","","false"
 "13.61.247.62","*.fusionauth.io","","","","","*.fusionauth.io|*.instance.fusionauth.io|*.instance.internal.fusionauth.io|*.local.fusionauth.io|*.internal.fusionauth.io","","false"
 "13.61.247.69","*.supabase.co","","","","","*.supabase.co|*.supabase.in","","false"

@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "100.29.213.236","kube-apiserver","","","","","66f3ed90e741797e289b262db6e330c5.gr7.us-east-1.eks.amazonaws.com|ip-10-0-177-142.ec2.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","10.100.0.1|192.168.3.68|10.0.177.142","false"
 "100.29.213.239","*.ethinksites.com","","","","","*.ethinksites.com","","false"
 "100.29.213.240","*.photoccino.com","","","","","*.photoccino.com","","false"

@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "63.185.231.119","www.citapreviadirecta.com","","","","","www.citapreviadirecta.com|citapreviadirecta.com","","false"
 "63.185.231.123","*.elbassicurazioni.it","","","","","*.elbassicurazioni.it","","false"
 "63.185.231.134","st-0d5fb06865ce4db094541994415ebb65.ecs.eu-central-1.on.aws","","","","","st-0d5fb06865ce4db094541994415ebb65.ecs.eu-central-1.on.aws","","false"

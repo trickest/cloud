@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "3.222.60.175","kubernetes-master","","","","","kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local|api.a.spatterson.dev.auvik.com|api.internal.a.spatterson.dev.auvik.com|api-a-spatterson-dev-auvi-nvmmim-111ff7c8036d8b6a.elb.us-east-1.amazonaws.com","100.64.0.1|127.0.0.1","false"
 "3.222.60.179","mm.launchpad.music","","","","","mm.launchpad.music","","false"
 "3.222.60.184","cxqapremium2512.cloud.teamcenter.com","","","","","cxqapremium2512.cloud.teamcenter.com","","false"

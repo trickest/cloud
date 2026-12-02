@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "51.118.89.90","kube-apiserver","","","","","eb6e645206c67cfaeab04e49b66869d7.sk1.eu-south-1.eks.amazonaws.com|ip-10-0-126-220.eu-south-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","10.100.0.1|192.168.171.99|10.0.126.220","false"
 "51.118.89.105","dr-test-mapserver.pangeacloud.it","","","","","dr-test-mapserver.pangeacloud.it","","false"
 "51.118.89.127","cergas-datasets-backend.unibocconi.it","","","","","cergas-datasets-backend.unibocconi.it","","false"

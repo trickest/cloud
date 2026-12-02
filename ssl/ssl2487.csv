@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "52.10.89.236","astra.datastax.com","","","","","*.apps.astra.datastax.com|*.astra.datastax.com|*.dashboard.astra.datastax.com|*.db.astra.datastax.com|*.studio.astra.datastax.com|*.sysdash.astra.datastax.com|astra.datastax.com","","false"
 "52.10.89.244","wfm4600917-nicewfm.nicecloudsvc.com","","","","","wfm4600917-nicewfm.nicecloudsvc.com","","false"
 "52.10.89.249","revenue-occupancy-reporting-app.choicehotels.com","","","","","revenue-occupancy-reporting-app.choicehotels.com","","false"

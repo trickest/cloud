@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "63.187.174.103","kube-apiserver","","","","","a01ca6d9e828803c96e4ff55a0b0b794.gr7.eu-central-1.eks.amazonaws.com|ip-172-16-171-57.eu-central-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|100.66.26.32|172.16.171.57","false"
 "63.187.174.105","portal.labor-boese.de","","","","","portal.labor-boese.de","","false"
 "63.187.174.110","kube-apiserver","","","","","3aabbe688e0bfb621e2d8243fa0ab659.gr7.eu-central-1.eks.amazonaws.com|ip-172-16-49-44.eu-central-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.0.56.94|172.16.49.44","false"

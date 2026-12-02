@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "182.24.10.126","kube-apiserver","","","","","585feaa9cbc6275cd529434b3bc54b1a.gr7.eks-cluster-gamma.ap-southeast-6.api.aws|ip-10-0-63-31.ap-southeast-6.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","fd47:7b4e:decf::1|2406:da12:8b6a:5101:0:1203:3477:33f1|10.0.63.31","false"
 "182.24.10.167","kube-apiserver","","","","","ce38b669759a8f4ee973bd8bf7ed80f7.gr7.ap-southeast-6.eks.amazonaws.com|ip-172-16-178-65.ap-southeast-6.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.0.52.192|172.16.178.65","false"
 "182.24.9.227","ease.prod.ap-southeast-6.ml-platform.aws.a2z.com","","","","","ease.prod.ap-southeast-6.ml-platform.aws.a2z.com","","false"

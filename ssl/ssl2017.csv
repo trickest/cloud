@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "56.68.62.86","*.fiot.my","","","","","*.fiot.my|fiot.my","","false"
 "56.68.62.48","kube-apiserver","","","","","f246c1c53f1c5933ef6e48d91bdc4224.gr7.ap-southeast-5.eks.amazonaws.com|ip-172-16-175-112.ap-southeast-5.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.2.67.44|172.16.175.112","false"
 "56.68.62.35","kube-apiserver","","","","","abc194cf6582cfc1c5230192aa094e8b.yl4.ap-southeast-5.eks.amazonaws.com|ip-172-16-190-150.ap-southeast-5.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.0.152.130|172.16.190.150","false"

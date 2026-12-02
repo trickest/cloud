@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "63.184.251.51","kube-apiserver","","","","","19b0478b8ac1544f0f422b241b4838c3.gr7.eu-central-1.eks.amazonaws.com|ip-172-16-40-226.eu-central-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.0.38.170|172.16.40.226","false"
 "63.184.251.54","api-prod-eu1.stratohcm.com","","","","","api-prod-eu1.stratohcm.com|*.api-prod-eu1.stratohcm.com","","false"
 "63.184.251.56","rackbeat.com","","","","","rackbeat.com|app.rackbeat.com","","false"

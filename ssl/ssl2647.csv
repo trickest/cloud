@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "54.207.67.141","workload.br-1.cloudone.trendmicro.com","","","","","workload.br-1.cloudone.trendmicro.com|*.workload.br-1.cloudone.trendmicro.com|*.internal.workload.br-1.cloudone.trendmicro.com","","false"
 "54.207.67.147","webfilter.controleinternet.com","","","","","webfilter.controleinternet.com","","false"
 "54.207.67.150","*.nubank.com.br","","","","","*.nubank.com.br|nubank.com.br","","false"

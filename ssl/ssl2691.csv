@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "54.192.24.208","idc-service-oz-fe.amazon.com","","","","","idc-service-oz-fe.amazon.com","","false"
 "54.192.24.55","gio-catalog-fe.amazon.com","","","","","gio-catalog-fe.amazon.com|catalog-fe.amazon.com|catalog-sc.amazon.co.jp|catalog-retail.amazon.co.jp","","false"
 "54.192.24.209","rewards.frequency.xyz","","","","","rewards.frequency.xyz|*.rewards.frequency.xyz","","false"

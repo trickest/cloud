@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "13.60.213.15","api.dineflow.et","","","","","api.dineflow.et","","false"
 "13.60.213.12","opentakserver","ZZ","WW","YY","XX","opentakserver","","false"
 "13.60.213.43","aispotter.duckdns.org","","","","","aispotter.duckdns.org","","false"

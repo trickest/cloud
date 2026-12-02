@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "16.208.151.26","kube-apiserver","","","","","70b2339fde131732bcbe211ae8866871.yl4.eks-cluster.ap-northeast-3.api.aws|ip-172-16-49-48.ap-northeast-3.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","fd6e:f19f:e9f3::1|2406:da16:8b3:3103:9315:ad9e:52a8:990c|172.16.49.48","false"
 "16.208.151.28","*.gamma.execute-api.ap-northeast-3.amazonaws.com","","","","","*.gamma.execute-api.ap-northeast-3.amazonaws.com","","false"
 "16.208.151.30","mypg.mynavi-agent.jp","","","","","mypg.mynavi-agent.jp","","false"

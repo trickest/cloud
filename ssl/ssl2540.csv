@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "34.252.168.20","interviewing.teambalio.com","","","","","interviewing.teambalio.com|*.interviewing.teambalio.com","","false"
 "34.252.168.31","*.dev.imgarena.dev","","","","","*.dev.imgarena.dev","","false"
 "34.252.168.44","*.novanext.it","","","","","*.novanext.it","","false"

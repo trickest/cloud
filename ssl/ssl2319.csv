@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "3.22.6.171","system.pur.golf","","","","","system.pur.golf|www.system.pur.golf","","false"
 "3.22.6.183","kube-apiserver","","","","","6a731b2deab079e8447a707abc2c66d8.gr7.us-east-2.eks.amazonaws.com|ip-172-16-190-84.us-east-2.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.10.231.240|172.16.190.84","false"
 "3.22.6.194","snq.essentialaccessibility.net","","","","","snq.essentialaccessibility.net","","false"

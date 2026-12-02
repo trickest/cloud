@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "63.184.149.203","*.k30yjv8c2rajj.eu-central-1.cs.amazonlightsail.com","","","","","*.k30yjv8c2rajj.eu-central-1.cs.amazonlightsail.com","","false"
 "63.184.149.204","local10.com","","","","","local10.com","","false"
 "63.184.149.207","*.aido.no","","","","","*.aido.no","","false"

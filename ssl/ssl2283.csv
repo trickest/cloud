@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "34.246.78.6","www.secure-bookings.net","TravelStay Limited","GB","Hitchin","","www.secure-bookings.net|secure-bookings.net","","false"
 "34.246.78.111","mcstaging.webstore.iec.ch","Magento Cloud","FR","","","","","true"
 "34.246.78.79","production-uat.globis.cloud","","","","","production-uat.globis.cloud|*.production-uat.globis.cloud","","false"

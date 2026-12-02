@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "54.177.230.246","*.joyread.com","","","","","*.joyread.com","","false"
 "54.177.230.248","main.bsk.us-west-1.prod.basin.security.aws.dev","","","","","main.bsk.us-west-1.prod.basin.security.aws.dev","","false"
 "54.177.231.5","*.hqznu4.usa-w1.cloudhub.io","","","","","*.hqznu4.usa-w1.cloudhub.io|*.internal-hqznu4.usa-w1.cloudhub.io","","false"

@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "100.57.65.206","*.consumerreports.org","Consumer Reports, Inc.","US","","New York","*.consumerreports.org|consumerreports.org|cr.org|whatthefee.com|www.consumerreports.org|www.cr.org","","false"
 "100.57.65.224","*.clay.cl","","","","","*.clay.cl","","false"
 "100.57.65.232","*.graylog.cloud","","","","","*.graylog.cloud","","false"

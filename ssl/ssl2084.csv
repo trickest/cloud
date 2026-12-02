@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "184.33.245.229","destacame.cl","","","","","destacame.cl|destacame.com.mx|*.destacame.com.mx|*.destacame.cl","","false"
 "184.33.245.234","*.api.coverforce.com","","","","","*.api.coverforce.com|*.cover-force.com|*.api.cover-force.com|*.coverforce.com","","false"
 "184.33.245.235","*.iot-wus.com","","","","","*.iot-wus.com|iot-wus.com","","false"

@@ -1,5 +1,6 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "100.57.224.117","staging.app.praetorianai.io","","","","","staging.app.praetorianai.io","","false"
 "100.57.224.119","cherokeectsdsc.aws.executime.com","","","","","cherokeectsdsc.aws.executime.com","","false"
 "100.57.224.121","api.menthor-investimentos.com","","","","","api.menthor-investimentos.com","","false"
