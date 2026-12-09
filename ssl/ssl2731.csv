@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "100.24.130.76","gis.springdalewaterar.gov","","","","","gis.springdalewaterar.gov|*.gis.springdalewaterar.gov","","false"
 "100.24.130.79","*.activityfeed.brightspace.com","","","","","*.activityfeed.brightspace.com","","false"
 "100.24.130.84","telehealth3.icanotes.com","","","","","telehealth3.icanotes.com","","false"

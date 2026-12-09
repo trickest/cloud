@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "175.41.246.16","kube-apiserver","","","","","93cbad836635e90159714e9ae1adab37.yl4.ap-northeast-1.eks.amazonaws.com|ip-172-16-104-119.ap-northeast-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.0.156.167|172.16.104.119","false"
 "175.41.246.18","dev-user-portal.braveridge.io","","","","","dev-user-portal.braveridge.io","","false"
 "175.41.246.22","noah-demo.com","","","","","noah-demo.com|*.wke.noah-demo.com|*.bevnd.noah-demo.com|*.al.noah-demo.com|*.noah-demo.com|*.be.noah-demo.com|*.lb.noah-demo.com|*.services.noah-demo.com|*.verify.noah-demo.com","","false"

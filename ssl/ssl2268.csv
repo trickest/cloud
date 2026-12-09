@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "3.212.105.56","*.dev.groundstar-ml-service.aws.inform-cloud.io","","","","","*.dev.groundstar-ml-service.aws.inform-cloud.io","","false"
 "3.212.105.54","kube-apiserver","","","","","622fdcc81f711d5a968a218e60923d83.gr7.us-east-1.eks.amazonaws.com|ip-172-16-175-0.ec2.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.2.4.206|172.16.175.0","false"
 "3.212.105.59","managed-tls-datum360-s-ue1-6a35e281dbc7.cloudos.autodesk.com","Autodesk, Inc.","US","San Francisco","California","managed-tls-datum360-s-ue1-6a35e281dbc7.cloudos.autodesk.com|datum-ddm-duc9fj2wj.datum360-s-ue1.cloudos.autodesk.com|duc9fj2wj.ddm.datum-staging.autodesk.com|duc9fj2wj.data.datum-staging.autodesk.com","","false"

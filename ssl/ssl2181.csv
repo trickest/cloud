@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "63.184.38.60","ws.ctc-test.stages.citytouch.com","","","","","ws.ctc-test.stages.citytouch.com","","false"
 "63.184.38.69","euronics.de","","","","","euronics.de|*.euronics.de","","false"
 "63.184.38.66","*.pvcloud.com","","","","","*.pvcloud.com","","false"

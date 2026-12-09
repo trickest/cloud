@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "16.79.19.37","kube-apiserver","","","","","c92ba240de573ca1a55e86102321e71c.gr7.eks-cluster.ap-southeast-3.api.aws|ip-10-0-171-82.ap-southeast-3.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","fd5f:5a04:125a::1|2406:da19:cfa:3f01:e4e1:4373:c9b0:ef53|10.0.171.82","false"
 "16.79.19.152","cp.datasync.ap-southeast-3.amazonaws.com","","","","","cp.datasync.ap-southeast-3.amazonaws.com","","false"
 "16.79.19.184","petfarma.biz","","","","","*.petfarma.biz|petfarma.biz","","false"

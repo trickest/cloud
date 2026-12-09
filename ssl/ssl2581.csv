@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "16.55.78.89","backend-miniapp.app-ducsa.com.uy","","","","","backend-miniapp.app-ducsa.com.uy|api-miniapp.app-ducsa.com.uy|static-miniapp.app-ducsa.com.uy","","false"
 "16.55.78.97","*.realoffice360.com","","","","","*.realoffice360.com","","false"
 "16.55.78.92","*.ca-central-1.es.amazonaws.com","","","","","*.ca-central-1.es.amazonaws.com","","false"

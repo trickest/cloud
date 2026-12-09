@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "3.103.235.186","kube-apiserver","","","","","5a160a9ce92101d4071ff33d5f4933a4.yl4.eks-cluster.ap-southeast-6.api.aws|ip-172-16-109-195.ap-southeast-6.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","fd5b:3201:41a9::1|2406:da12:8fb7:1e02:0:baa:44bf:666a|172.16.109.195","false"
 "3.103.235.206","kube-apiserver","","","","","805f676489b435d121617ba7ca372b6d.gr7.gamma.ap-southeast-6.clusters.wesley.amazonaws.com|ip-10-0-182-25.ap-southeast-6.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.23.0.1|192.168.202.146|10.0.182.25","false"
 "3.103.235.217","apse6-c.tcm.ap-southeast-6.rds.alameda.aws.dev","","","","","apse6-c.tcm.ap-southeast-6.rds.alameda.aws.dev","","false"

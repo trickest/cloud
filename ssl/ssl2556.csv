@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "34.249.202.55","programs-query-api-eks-auth-production.eks-c2.yle.fi","","","","","programs-query-api-eks-auth-production.eks-c2.yle.fi","","false"
 "34.249.202.62","rit.accenture.com","Accenture LLP","US","Chicago","Illinois","rit.accenture.com","","false"
 "34.249.202.61","*.dz.infinixmobility.com","","","","","*.dz.infinixmobility.com","","false"

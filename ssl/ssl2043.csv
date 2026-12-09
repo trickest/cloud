@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "16.18.38.163","servicediscovery.eu-central-2.amazonaws.com","","","","","servicediscovery.eu-central-2.amazonaws.com|servicediscovery.eu-central-2.api.aws","","false"
 "16.18.38.191","*.eucentral-2-https-canary.waf.aws.dev","","","","","*.eucentral-2-https-canary.waf.aws.dev","","false"
 "16.18.38.201","kube-apiserver","","","","","26d8054ee14f239eeead6740f38b92c9.gr7.eks-cluster-gamma.eu-central-2.api.aws|ip-172-16-117-134.eu-central-2.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","fd1a:138a:a33f::1|2a05:d019:4d:dd02:9634:3e72:7a8f:bbf3|172.16.117.134","false"

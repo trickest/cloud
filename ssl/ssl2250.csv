@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "54.174.93.33","kube-apiserver","","","","","6dc0788b42595aa96e466b93053fe00f.gr7.us-east-1.eks.amazonaws.com|ip-172-16-40-39.ec2.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.99.64.227|172.16.40.39","false"
 "54.174.93.44","*.nlj02mqj6cbju.us-east-1.cs.amazonlightsail.com","","","","","*.nlj02mqj6cbju.us-east-1.cs.amazonlightsail.com","","false"
 "54.174.93.47","*.us-east-1.es.amazonaws.com","","","","","*.us-east-1.es.amazonaws.com","","false"

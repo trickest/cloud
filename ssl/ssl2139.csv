@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "18.202.121.77","kube-apiserver","","","","","334b8a3a099bbbb7c9613622edc7c5bd.yl4.eu-west-1.eks.amazonaws.com|ip-172-16-119-225.eu-west-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.0.36.157|172.16.119.225","false"
 "18.202.121.78","*.marketplace.gostudent.org","","","","","*.marketplace.gostudent.org","","false"
 "18.202.121.90","*.go-evio.com","","","","","*.go-evio.com|go-evio.com","","false"

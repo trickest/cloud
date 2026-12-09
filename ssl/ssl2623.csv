@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "100.29.71.45","backend-api.cienradios.com","","","","","backend-api.cienradios.com","","false"
 "100.29.71.44","*.us-east-1.es.amazonaws.com","","","","","*.us-east-1.es.amazonaws.com","","false"
 "100.29.71.59","grafana.pura.prod.dataplatforms.io","","","","","grafana.pura.prod.dataplatforms.io|grafana.pura.dev.dataplatforms.io|grafana.pura.qa.dataplatforms.io","","false"

@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "184.34.52.47","kube-apiserver","","","","","4b858eff1d621773e251d969a3ce0b7f.gr7.us-west-2.eks.amazonaws.com|ip-172-16-121-188.us-west-2.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.0.1.140|172.16.121.188","false"
 "184.34.52.54","*.test.summitesp.com","","","","","*.test.summitesp.com|test.summitesp.com","","false"
 "184.34.52.56","circulodecredito.com.mx","","","","","circulodecredito.com.mx|*.circulodecredito.com.mx","","false"

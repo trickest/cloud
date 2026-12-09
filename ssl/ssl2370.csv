@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "52.52.189.243","*.shiftrx.io","","","","","*.shiftrx.io","","false"
 "52.52.189.247","*.backops.ai","","","","","*.backops.ai","","false"
 "52.52.189.254","*.cloud.risa.com","","","","","*.cloud.risa.com|cloud.risa.com|risa.com|*.risa.com","","false"

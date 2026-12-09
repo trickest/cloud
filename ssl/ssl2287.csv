@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "34.247.236.24","kube-apiserver","","","","","8faf4f0d06567b8717fd4796cb3cece8.yl4.eu-west-1.eks.amazonaws.com|ip-172-16-62-193.eu-west-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.2.30.6|172.16.62.193","false"
 "34.247.236.27","bbg464hpkfn8ch4kq22d442q8bk9h99n.bbc.co.uk","British Broadcasting Corporation","GB","London","","ci-games.cloud.bbc.co.uk|ci-games.tools.bbc.co.uk|ci-games.api.bbci.co.uk|ci-games.api.bbc.co.uk|ci-games.api.bbc.com|ci-games.md.bbc.co.uk","","false"
 "34.247.236.32","Kubernetes Ingress Controller Fake Certificate","Acme Co","","","","ingress.local","","true"

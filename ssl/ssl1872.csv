@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "52.192.239.130","stg-backoffice.dhw.apws.panasonic.com","","","","","stg-backoffice.dhw.apws.panasonic.com","","false"
 "52.192.239.138","*.legal-agent.jp","","","","","*.legal-agent.jp|legal-agent.jp","","false"
 "52.192.239.143","sandbox-aws-fy2026.pqcd.net","","","","","sandbox-aws-fy2026.pqcd.net|*.sandbox-aws-fy2026.pqcd.net","","false"

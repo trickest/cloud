@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "3.6.123.216","biryanitalks.in","","","","","biryanitalks.in","","false"
 "3.6.123.220","*.osfin.ai","","","","","*.osfin.ai|osfin.ai","","false"
 "3.6.123.226","3.6.123.226","Self-signed certificate","IN","Bangalore","KA","www.gok-eproc2.in|auth.gok-eproc2.in|localhost|ip-10-0-1-8.ap-south-1.compute.internal","3.6.123.226|10.0.2.26|10.0.1.8|10.0.2.229|127.0.0.1|::1|10.0.2.181|10.0.2.239","true"

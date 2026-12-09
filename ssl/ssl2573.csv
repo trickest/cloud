@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "18.100.103.159","kube-apiserver","","","","","01b6f382d874a36e2a09c133ba58522c.sk1.gamma.eu-south-2.clusters.wesley.amazonaws.com|ip-10-0-96-6.eu-south-2.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","10.100.0.1|172.31.26.224|10.0.96.6","false"
 "18.100.103.123","dataplane.rum-gamma.eu-south-2.amazonaws.com","","","","","dataplane.rum-gamma.eu-south-2.amazonaws.com|*.rum-dataplane-gamma.eu-south-2.vpce.amazonaws.com","","false"
 "18.100.103.139","*.eu-south-2.es.amazonaws.com","","","","","*.eu-south-2.es.amazonaws.com","","false"

@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "43.196.16.109","s3bakerstreet-prod.bjs.aws-border.cn","Amazon.com Inc.","US","Seattle","Washington","s3bakerstreet-prod.bjs.aws-border.cn","","false"
 "43.196.16.222","aurum-schnapps-api-preprod.bjs.aws-border.com","Amazon.com Inc.","US","Seattle","Washington","api.preprod.cn-north-1.schnapps.aws-cn.aurum.rds.aws.dev|aurum-schnapps-api-preprod.bjs.aws-border.com","","false"
 "43.196.17.36","wtf-ap-backbone.cn-north-1.amazonaws.com.cn","Amazon Connect Technology Services (Beijing) Co. Ltd.","CN","Beijing","Beijing","wtf-ap-backbone.cn-north-1.amazonaws.com.cn","","false"

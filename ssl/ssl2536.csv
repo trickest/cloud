@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "100.61.220.84","prod.usea1aws.nauto.systems","","","","","prod.usea1aws.nauto.systems|*.prod.usea1aws.nauto.systems","","false"
 "100.61.220.93","*.star.tamu.edu","","","","","*.star.tamu.edu","","false"
 "100.61.220.94","articulate.blue","","","","","articulate.blue|*.articulate.blue","","false"

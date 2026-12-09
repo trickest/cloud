@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "16.78.68.91","kube-apiserver","","","","","a079a3bc5339026c1d2487daff554f67.yl4.eks-cluster.ap-southeast-3.api.aws|ip-172-16-123-64.ap-southeast-3.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","fdf5:7b98:7d5d::1|2406:da19:96a:231d:0:2637:4a:bd34|172.16.123.64","false"
 "16.78.68.83","kube-apiserver","","","","","2f6e13f724ac04c24be6207bf97e295e.yl4.ap-southeast-3.eks.amazonaws.com|ip-10-0-46-24.ap-southeast-3.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","10.100.0.1|172.22.88.108|10.0.46.24","false"
 "16.78.68.71","*.wingscorp.com","","","","","*.wingscorp.com|wingscorp.com","","false"

@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "13.223.3.154","*.olist.com","","","","","*.olist.com|olistshops.io|*.sandbox.vnda.io|olistshops.com|*.webhooks.hub.olist.com|olistpax.com.br|*.vnda.io|*.olist.com.br|*.olistcontadigital.com.br|olistpax.com|*.olistpax.com|*.tiny.com.br|olist.com.br|*.olistpax.com.br|*.ops.olist.io|*.olistshops.io|paxexpress.com.br|olist.com|*.paxexpress.com.br|*.hub.olist.com|*.pax.app.br|*.staging.olistshops.io|*.olist.io|pax.app.br|ops.olist.io|vnda.io","","false"
 "13.223.3.142","*.gongfutrip.com","","","","","*.gongfutrip.com","","false"
 "13.223.3.129","*.nbitv7m7o6skm.us-east-1.cs.amazonlightsail.com","","","","","*.nbitv7m7o6skm.us-east-1.cs.amazonlightsail.com","","false"

@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "3.7.110.223","kube-apiserver","","","","","34dccecd902cbcee2f9362e8258108a5.gr7.ap-south-1.eks.amazonaws.com|ip-172-16-112-0.ap-south-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.10.18.205|172.16.112.0","false"
 "3.7.110.230","chocolala-api.devserver84.com","","","","","chocolala-api.devserver84.com","","false"
 "3.7.110.233","2spoonsmore.com","","","","","2spoonsmore.com|www.2spoonsmore.com","","false"

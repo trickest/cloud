@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "3.221.164.13","kubernetes","kubernetes","","","","localhost|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local|openshift|openshift.default|openshift.default.svc|openshift.default.svc.cluster.local|api.egor-rfe014.937s.p3.openshiftapps.com|api.egor-rfe014.hypershift.local","127.0.0.1|::1|172.30.0.1|172.20.0.1","false"
 "3.221.164.19","kibana.prod-na.vpd.elasticsearch.performance.vendors.a2z.com","","","","","kibana.prod-na.vpd.elasticsearch.performance.vendors.a2z.com","","false"
 "3.221.164.22","aws.tamg.cloud","","","","","aws.tamg.cloud|*.aws.tamg.cloud","","false"

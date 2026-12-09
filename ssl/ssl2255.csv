@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "18.196.130.44","*.mis.splunkcloud.com","Splunk LLC","US","San Francisco","California","*.mis.splunkcloud.com|mis.splunkcloud.com|*.pvt.mis.splunkcloud.com|http-inputs-mis.splunkcloud.com|*.http-inputs-mis.splunkcloud.com|akamai-inputs-mis.splunkcloud.com|*.akamai-inputs-mis.splunkcloud.com|http-inputs-ack-mis.splunkcloud.com|*.http-inputs-ack-mis.splunkcloud.com|http-inputs-firehose-mis.splunkcloud.com|*.http-inputs-firehose-mis.splunkcloud.com|idm-mis.splunkcloud.com|*.idm-mis.splunkcloud.com|pvt.mis.splunkcloud.com","","false"
 "18.196.130.50","kube-apiserver","","","","","c66095df7b27ed54587753953f94096b.gr7.eu-central-1.eks.amazonaws.com|ip-10-0-62-30.eu-central-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","10.100.0.1|192.168.172.156|10.0.62.30","false"
 "18.196.130.75","*.eu-central-1.es.amazonaws.com","","","","","*.eu-central-1.es.amazonaws.com","","false"

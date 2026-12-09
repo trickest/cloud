@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "3.22.92.70","optherium.io","","","","","optherium.io|*.optherium.io","","false"
 "3.22.92.73","*.uat.web.windstarcruises.cloud","","","","","*.uat.web.windstarcruises.cloud|middleware.uat.web.windstarcruises.cloud","","false"
 "3.22.92.78","dev.carteiras.pagimovel.com.br","","","","","dev.carteiras.pagimovel.com.br|dev.clientes.pagimovel.com.br|dev.leiloeiros.pagimovel.com.br|dev.corretores.pagimovel.com.br|dev.analista.pagimovel.com.br","","false"

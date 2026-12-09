@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "52.33.251.159","*.s3-object-lambda.us-west-2.amazonaws.com","","","","","*.s3-object-lambda.us-west-2.amazonaws.com|*.s3.us-west-2.amazonaws.com","","false"
 "52.33.251.161","www.archcast.net","","","","","www.archcast.net","","false"
 "52.33.251.185","kube-apiserver","","","","","52cd475075075b109295473aa813ee59.gr7.us-west-2.eks.amazonaws.com|ip-10-0-121-160.us-west-2.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","10.99.0.1|172.29.2.182|10.0.121.160","false"

@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "52.77.66.56","*.pscp.tv","","","","","*.pscp.tv|pscp.tv","","false"
 "52.77.66.59","*.asiapay.com","","","","","*.asiapay.com|asiapay.com","","false"
 "52.77.66.73","*.beraucoal.co.id","","","","","*.beraucoal.co.id","","false"

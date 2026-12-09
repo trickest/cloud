@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "54.160.85.24","*.bachfa.splunkcloud.com","Splunk LLC","US","San Francisco","California","*.bachfa.splunkcloud.com|bachfa.splunkcloud.com|*.pvt.bachfa.splunkcloud.com|http-inputs-bachfa.splunkcloud.com|*.http-inputs-bachfa.splunkcloud.com|akamai-inputs-bachfa.splunkcloud.com|*.akamai-inputs-bachfa.splunkcloud.com|http-inputs-ack-bachfa.splunkcloud.com|*.http-inputs-ack-bachfa.splunkcloud.com|http-inputs-firehose-bachfa.splunkcloud.com|*.http-inputs-firehose-bachfa.splunkcloud.com|pvt.bachfa.splunkcloud.com","","false"
 "54.160.85.36","demo.doyoukare.com","","","","","demo.doyoukare.com|*.demo.doyoukare.com","","false"
 "54.160.85.45","*.0l9eudou33isu.us-east-1.cs.amazonlightsail.com","","","","","*.0l9eudou33isu.us-east-1.cs.amazonlightsail.com","","false"

@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "16.174.99.15","kube-apiserver","","","","","d419e84a0b79e87fb5598a406acc2704.yl4.gamma.ca-west-1.clusters.wesley.amazonaws.com|ip-172-16-60-74.ca-west-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.0.179.237|169.254.1.2|172.16.60.74","false"
 "16.174.99.24","main.bsk.ca-west-1.beta.basin.security.aws.dev","","","","","main.bsk.ca-west-1.beta.basin.security.aws.dev","","false"
 "16.174.99.42","kube-apiserver","","","","","d1242b2d92949c8b47311de61795d814.yl4.ca-west-1.eks.amazonaws.com|ip-172-16-121-221.ca-west-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.0.167.7|172.16.121.221","false"

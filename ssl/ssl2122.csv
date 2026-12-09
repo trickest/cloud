@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "54.235.99.215","dev.socket.dashg.us","","","","","dev.socket.dashg.us","","false"
 "54.235.99.232","*.inkafarma.pe","","","","","*.inkafarma.pe","","false"
 "54.235.99.241","alteryx.sweetgreen.com","","","","","alteryx.sweetgreen.com","","false"

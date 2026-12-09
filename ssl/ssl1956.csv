@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "184.195.2.119","inmoclick.com","","","","","inmoclick.com|gestion.inmoclick.com|gestionapi.inmoclick.com|pma.inmoclick.com|www.inmoclick.com|mail.inmoclick.com","","false"
 "184.195.2.120","*.us-east-1.es.amazonaws.com","","","","","*.us-east-1.es.amazonaws.com|*.cell-02.us-east-1.es.amazonaws.com","","false"
 "184.195.2.121","*.whatson.mediagenix.io","","","","","*.whatson.mediagenix.io","","false"

@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "16.164.173.166","*.c2.airflow.il-central-1.on.aws","","","","","*.c2.airflow.il-central-1.on.aws","","false"
 "16.164.173.170","pixli.co.il","","","","","pixli.co.il|www.pixli.co.il","","false"
 "16.164.173.177","*.specterx.com","","","","","*.specterx.com","","false"

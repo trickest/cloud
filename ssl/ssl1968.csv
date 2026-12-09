@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "3.254.178.210","streams.dynamodb.eu-west-1.amazonaws.com","","","","","streams.dynamodb.eu-west-1.amazonaws.com|*.streams.dynamodb.eu-west-1.vpce.amazonaws.com|*.streams-ddb.eu-west-1.amazonaws.com|streams-dynamodb.eu-west-1.api.aws|*.streams-ddb.eu-west-1.api.aws","","false"
 "3.254.178.212","streams.dynamodb.eu-west-1.amazonaws.com","","","","","streams.dynamodb.eu-west-1.amazonaws.com|*.streams.dynamodb.eu-west-1.vpce.amazonaws.com|*.streams-ddb.eu-west-1.amazonaws.com|streams-dynamodb.eu-west-1.api.aws|*.streams-ddb.eu-west-1.api.aws","","false"
 "3.254.178.213","streams.dynamodb.eu-west-1.amazonaws.com","","","","","streams.dynamodb.eu-west-1.amazonaws.com|*.streams.dynamodb.eu-west-1.vpce.amazonaws.com|*.streams-ddb.eu-west-1.amazonaws.com|streams-dynamodb.eu-west-1.api.aws|*.streams-ddb.eu-west-1.api.aws","","false"

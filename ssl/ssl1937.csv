@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "184.192.13.98","*.detailroi.com","","","","","*.detailroi.com|detailroi.com","","false"
 "184.192.13.152","stage.usaa.getdbt.com","","","","","*.metadata.usaa-stage.dbt.com|*.semantic-layer.usaa-stage.dbt.com|*.usaa-stage.dbt.com|metadata.stage.usaa.getdbt.com|semantic-layer.stage.usaa.getdbt.com|stage.usaa.getdbt.com","","false"
 "184.192.13.182","*.execute-api.us-east-1.amazonaws.com","","","","","*.execute-api.us-east-1.amazonaws.com","","false"

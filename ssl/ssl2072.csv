@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "52.16.41.58","*.iconplc.com","ICON Clinical Research, L.P.","US","North Wales","Pennsylvania","*.iconplc.com|iconplc.com|www.iconplc.com|*.mapi-trust.org|mapi-trust.org|www.mapi-trust.org|*.accellacare.com|accellacare.com|www.accellacare.com|*.docsglobal.com|docsglobal.com|www.docsglobal.com|*.cl3.iconplc.com|*.cl2.iconplc.com|*.cl1.iconplc.com|*.mapigroup.com|www.mapigroup.com|mapigroup.com|*.icolabs.com|icolabs.com|*.symphonyhealth.com|symphonyhealth.com|www.symphonyhealth.com","","false"
 "52.16.41.50","*.eu-west-1.osis.amazonaws.com","","","","","*.eu-west-1.osis.amazonaws.com|*.osis.eu-west-1.vpce.amazonaws.com","","false"
 "52.16.41.62","*.statsperform.com","","","","","*.statsperform.com","","false"

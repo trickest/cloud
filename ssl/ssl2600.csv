@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "40.38.205.148","pofadder-int-cell1-1.us-gov-west-1.amazonaws.com","Amazon.com Inc.","US","Seattle","Washington","pofadder-int-cell1-1.us-gov-west-1.amazonaws.com","","false"
 "40.38.205.150","net-locality.us-gov-west-1.amazonaws.com","Amazon.com Inc.","US","Seattle","Washington","net-locality.us-gov-west-1.amazonaws.com","","false"
 "40.38.205.151","sts-oidc.us-gov-west-1.amazonaws.com","","","","","sts-oidc.us-gov-west-1.amazonaws.com|*.workloads.tokens.sts.us-gov.api.aws|sts-oidc.us-gov-west-1.api.aws|*.tokens.sts.us-gov.api.aws|*.sts-oidc.us-gov-west-1.vpce.amazonaws.com","","false"

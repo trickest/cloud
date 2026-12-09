@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "34.249.116.120","*.feedzai.com","","","","","*.feedzai.com|feedzai.com","","false"
 "34.249.116.122","yddrasil-sandbox.eks-c11t.yle.fi","","","","","yddrasil-sandbox.eks-c11t.yle.fi","","false"
 "34.249.116.126","eazy-track.groupcls.com","","","","","eazy-track.groupcls.com","","false"

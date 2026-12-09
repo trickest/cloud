@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "34.241.73.7","kube-apiserver","","","","","67139bc36786bd82d67a412394187f56.gr7.eu-west-1.eks.amazonaws.com|ip-172-16-52-126.eu-west-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|100.66.13.47|172.16.52.126","false"
 "34.241.73.20","api.prod.signalling.blink.amazon.dev","","","","","api.prod.signalling.blink.amazon.dev|api.970416437764.eu-west-1.prod.signalling.blink.amazon.dev|api.eu-west-1.prod.signalling.blink.amazon.dev","","false"
 "34.241.73.18","eu-west-1.prod.threat-evaluation.identity.aws.dev","","","","","eu-west-1.prod.threat-evaluation.identity.aws.dev","","false"

@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "52.73.186.1","kube-apiserver","","","","","96c286c269f64cc8f4600ad6acadb52f.gr7.us-east-1.eks.amazonaws.com|ip-172-16-47-179.ec2.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.211.189.90|172.16.47.179","false"
 "52.73.186.5","mapdev.cadm.harvard.edu","President and Fellows of Harvard College","US","","Massachusetts","mapdev.cadm.harvard.edu|adgwapps1000011.university.harvard.edu|hpo-arcgis-app01.dev.cadm.cloud.huit.harvard.edu|hpo-arcgis.dev.cadm.cloud.huit.harvard.edu","","false"
 "52.73.186.7","www.loftyallure.com","","","","","loftyallure.com|www.loftyallure.com","","false"

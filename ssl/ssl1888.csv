@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "35.72.64.215","*.5pkudq5st8au2.ap-northeast-1.cs.amazonlightsail.com","","","","","*.5pkudq5st8au2.ap-northeast-1.cs.amazonlightsail.com","","false"
 "35.72.64.220","marison.jp","","","","","marison.jp|*.marison.jp","","false"
 "35.72.64.223","api.staging.native.promo-talk.com","","","","","api.staging.native.promo-talk.com","","false"

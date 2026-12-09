@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "18.153.236.76","kube-apiserver","","","","","e938b59910147452a60bda08a626f076.gr7.eu-central-1.eks.amazonaws.com|ip-172-16-117-128.eu-central-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.0.54.128|172.16.117.128","false"
 "18.153.236.98","prerender.test.whiskymarket.com","","","","","prerender.test.whiskymarket.com","","false"
 "18.153.236.94","kube-apiserver","","","","","9b09dde00aed1eb7bac9ab3254c29b52.gr7.eu-central-1.eks.amazonaws.com|ip-172-16-51-76.eu-central-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.0.13.156|172.16.51.76","false"

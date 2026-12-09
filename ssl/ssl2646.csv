@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "100.55.239.63","analytics.jaasify.com","","","","","analytics.jaasify.com","","false"
 "100.55.239.64","*.e2e-integration.kizen.dev","","","","","*.e2e-integration.kizen.dev|e2e-integration.kizen.dev","","false"
 "100.55.239.67","kube-apiserver","","","","","ae7be90330df263197de775bff2a5481.gr7.us-east-1.eks.amazonaws.com|ip-10-0-179-216.ec2.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","10.100.0.1|172.202.105.235|10.0.179.216","false"

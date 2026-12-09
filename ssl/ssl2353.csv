@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "18.139.35.79","kube-apiserver","","","","","9648a99753e7c304ec7444a554225948.yl4.ap-southeast-1.eks.amazonaws.com|ip-172-16-35-89.ap-southeast-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.235.55.249|172.16.35.89","false"
 "18.139.35.70","kube-apiserver","","","","","e4ca090d48b6ee915230d5fdfec00262.gr7.ap-southeast-1.eks.amazonaws.com|ip-172-16-186-228.ap-southeast-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.36.120.25|172.16.186.228","false"
 "18.139.35.87","bakode-api.qosko.com","","","","","bakode-api.qosko.com","","false"

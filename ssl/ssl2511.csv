@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "3.34.115.228","kube-apiserver","","","","","41a01b202a348e23569cfa61534a2955.gr7.ap-northeast-2.eks.amazonaws.com|ip-172-16-104-236.ap-northeast-2.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.30.150.38|172.16.104.236","false"
 "3.34.115.231","wainplus.com","","","","","wainplus.com|www.wainplus.com","","false"
 "3.34.115.235","*.b68mdsctdub28.ap-northeast-2.cs.amazonlightsail.com","","","","","*.b68mdsctdub28.ap-northeast-2.cs.amazonlightsail.com","","false"

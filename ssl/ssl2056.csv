@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "3.223.179.169","*.infra-int.iad.run.hashicorp.services","","","","","*.infra-int.iad.run.hashicorp.services","","false"
 "3.223.179.168","*.trustoo.io","","","","","*.trustoo.io","","false"
 "3.223.179.172","star2star.net","Sangoma Technologies Corporation","CA","Markham","Ontario","star2star.net|*.star2star.net","","false"

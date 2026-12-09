@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "100.28.236.153","origin.redirectors.production.us-east-1.aws.ngeo.com","","","","","origin.redirectors.production.us-east-1.aws.ngeo.com|www.nglkservice.com|www.nationalgeographicexpeditions.com|natgeokids.com|ngexpeditions.com|prod.safarilive.nationalgeographic.com|www.ngkservice.com|nationalgeographic.com|www.natgeokids.com|natgeo.global|ngkservice.com|nghservice.com|nationalgeographicexpeditions.com|www.ngexpeditions.com|www.natgeojunior.be|nglkservice.com|video.nationalgeographic.com|www.nghistory.com|nghistory.com|natgeojunior.be|www.nghservice.com|*.nationalgeographic.com","","false"
 "100.28.236.156","kube-apiserver","","","","","d06bcdaf0dbd8a7a22027b659bb84fe2.gr7.us-east-1.eks.amazonaws.com|ip-10-0-56-237.ec2.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","10.3.0.1|192.171.85.72|10.0.56.237","false"
 "100.28.236.162","tst01.radiantlogic.io","","","","","tst01.radiantlogic.io|*.tst01.radiantlogic.io","","false"

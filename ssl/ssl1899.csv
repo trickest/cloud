@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "54.194.64.173","pige.coopiot.run","","","","","pige.coopiot.run|pige.backend.coopiot.run|pige.keycloak.coopiot.run","","false"
 "54.194.64.182","ir.baswareqa.com","","","","","ir.baswareqa.com","","false"
 "54.194.64.181","kube-apiserver","","","","","e3bbb7d4d4fdb168ff2fe0afd5047d7f.gr7.eu-west-1.eks.amazonaws.com|ip-172-16-40-18.eu-west-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.0.3.144|172.16.40.18","false"

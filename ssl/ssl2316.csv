@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "3.20.211.97","providers.alphaeon.com","","","","","api.alphaeon.com|enroll.alphaeon.com|flex.alphaeon.com|ids.prod.alphaeon.com|internal.alphaeon.com|portal.alphaeon.com|providers.alphaeon.com|treasury.alphaeon.com|webhook.alphaeon.com","","false"
 "3.20.211.109","kube-apiserver","","","","","10a3f176b02b2f7594216f6e2d5ebb62.gr7.us-east-2.eks.amazonaws.com|ip-172-16-119-74.us-east-2.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|100.66.46.126|172.16.119.74","false"
 "3.20.211.111","kube-apiserver","","","","","6e98aac05d68096e36730e425ab4027d.gr7.us-east-2.eks.amazonaws.com|ip-172-16-60-129.us-east-2.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.100.50.253|172.16.60.129","false"

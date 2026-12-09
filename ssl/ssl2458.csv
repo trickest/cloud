@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "95.41.42.156","ktstdev.com","","","","","ktstdev.com|*.ktstdev.com","","false"
 "95.41.42.164","*.blockpurse.io","","","","","*.blockpurse.io","","false"
 "95.41.42.184","","Default Company Ltd","XX","Default City","","","","true"

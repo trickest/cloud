@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "52.193.169.94","staging.pan-dora.net","","","","","staging.pan-dora.net","","false"
 "52.193.169.97","kube-apiserver","","","","","9d60cfd932385db329fb0a60e55f4d09.gr7.ap-northeast-1.eks.amazonaws.com|ip-172-16-104-155.ap-northeast-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.0.149.86|172.16.104.155","false"
 "52.193.169.98","api.stg.avacareer.com","","","","","api.stg.avacareer.com|stream.stg.avacareer.com","","false"

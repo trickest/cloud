@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "54.188.238.3","*.mgmtsvc.us1.aurascape.io","","","","","*.mgmtsvc.us1.aurascape.io|*.mgmt.us1.aurascape.io|*.teams.us1.aurascape.io|*.doc-upsert-gw.us1.aurascape.io|*.wiredb.us1.aurascape.io|*.wirechannels.us1.aurascape.io|*.slack.us1.aurascape.io|*.cid.us1.aurascape.io|*.doc-query-gw.us1.aurascape.io","","false"
 "54.188.238.5","staging-d2m7szsebon1nn.halalfull.com","","","","","staging-d2m7szsebon1nn.halalfull.com","","false"
 "54.188.238.12","scbe.sit.api.here.com","HERE Global B.V.","NL","Eindhoven","Noord-Brabant","scbe.sit.api.here.com|sit.us-east-1.scbe.api.here.com|sit.us-west-2.scbe.api.here.com|sit.eu-west-1.scbe.api.here.com|sit.ap-southeast-1.scbe.api.here.com","","false"

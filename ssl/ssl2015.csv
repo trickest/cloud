@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "16.164.42.129","kube-apiserver","","","","","e3c0cb2dcc107c31d2c9d01c408dfcdf.gr7.eks-cluster-gamma.il-central-1.api.aws|ip-172-16-44-33.il-central-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","fd2c:4b6a:db49::1|2a05:d025:ac3:ac07:6e49:4c28:77be:8fc6|172.16.44.33","false"
 "16.164.42.127","*.opmed.ai","","","","","*.opmed.ai","","false"
 "16.164.42.139","cell2.prod.il-central-1.abacus.athena.aws.dev","","","","","cell2.prod.il-central-1.abacus.athena.aws.dev","","false"

@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "51.94.142.166","kube-apiserver","","","","","28fe0d59aad23992cda27fd7d95732da.gr7.eu-south-2.eks.amazonaws.com|ip-172-16-54-77.eu-south-2.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.11.4.92|172.16.54.77","false"
 "51.94.142.220","beta-eu-south-2.torchbe.insite-gtts.amazon.dev","","","","","beta-eu-south-2.torchbe.insite-gtts.amazon.dev|private.corp.beta-eu-south-2.torchbe.insite-gtts.amazon.dev|corp.beta-eu-south-2.torchbe.insite-gtts.amazon.dev|public.beta-eu-south-2.torchbe.insite-gtts.amazon.dev","","false"
 "51.94.142.186","policystore-s2s.prod.eu-south-2.quicksight.aws.a2z.com","","","","","policystore-s2s.prod.eu-south-2.quicksight.aws.a2z.com","","false"

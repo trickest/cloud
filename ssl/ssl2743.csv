@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "18.216.80.13","shakecast-test.odot.ok.gov","","","","","shakecast-test.odot.ok.gov","","false"
 "18.216.80.24","*.dev.ciswired.com","","","","","*.dev.ciswired.com","","false"
 "18.216.80.22","kube-apiserver","","","","","77b78b4027a6fd1f784ffe01f4e4db8d.gr7.us-east-2.eks.amazonaws.com|ip-172-16-43-63.us-east-2.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.72.54.171|172.16.43.63","false"

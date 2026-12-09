@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "34.207.5.242","kube-apiserver","","","","","d826aaf29b68e29e3074c1f21f516360.gr7.us-east-1.eks.amazonaws.com|ip-172-16-126-112.ec2.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.50.28.140|172.16.126.112","false"
 "34.207.5.243","expert-studio-api-t7114188s.fctl.app","","","","","expert-studio-api-t7114188s.fctl.app","","false"
 "34.207.5.244","calvin.hub.peri.so","","","","","calvin.hub.peri.so|*.calvin.hub.peri.so","","false"

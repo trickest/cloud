@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "100.50.205.118","dgxc-haproxy-test.dgxcloud.ai","","","","","dgxc-haproxy-test.dgxcloud.ai|*.dgxc-haproxy-test.dgxcloud.ai|*.inference.dgxc-haproxy-test.dgxcloud.ai","","false"
 "100.50.205.121","*.golftec.com","","","","","*.golftec.com","","false"
 "100.50.205.124","noprod.paigo.dev","","","","","noprod.paigo.dev|*.noprod.paigo.dev","","false"

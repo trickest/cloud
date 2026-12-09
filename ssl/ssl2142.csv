@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "18.203.175.120","kube-apiserver","","","","","78de579cab698150b5a0790b0eaf2d5b.gr7.eu-west-1.eks.amazonaws.com|ip-172-16-180-194.eu-west-1.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.12.162.28|172.16.180.194","false"
 "18.203.175.131","*.memorial.sahwiraglenforest.com","","","","","*.memorial.sahwiraglenforest.com","","false"
 "18.203.175.138","api.collinsdictionary.com","","","","","api.collinsdictionary.com","","false"

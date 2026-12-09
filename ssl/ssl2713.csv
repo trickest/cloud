@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "18.160.98.113","*.cf.bondarev.me","","","","","*.cf.bondarev.me|cf.bondarev.me","","false"
 "18.160.98.117","ft.domainrelay.if.s3.cilite.docomo.ne.jp","","","","","ft.domainrelay.if.s3.cilite.docomo.ne.jp","","false"
 "18.160.98.148","*.peoplematter.com","","","","","*.peoplematter.com|peoplematter.com","","false"

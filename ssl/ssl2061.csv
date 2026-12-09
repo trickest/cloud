@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "18.228.76.99","smart.coop.br","","","","","smart.coop.br|*.smart.coop.br","","false"
 "18.228.76.112","caprover.com","CapRover.com","CA","Vancouver","British Columbia","","","true"
 "18.228.76.109","mcstaging.casaalmeida.com.br","Magento Cloud","FR","","","","","true"

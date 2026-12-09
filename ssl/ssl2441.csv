@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "52.65.50.44","api.minau.bhp.avassa.net","","","","","api|api.control-tower.site.minau.bhp.avassa.net|api.internal|api.minau.bhp.avassa.net|control-tower-003|control-tower-003.control-tower.site.minau.bhp.avassa.net|registry.minau.bhp.avassa.net","10.20.40.1","false"
 "52.65.50.66","*.q4vd555nynaf8.ap-southeast-2.cs.amazonlightsail.com","","","","","*.q4vd555nynaf8.ap-southeast-2.cs.amazonlightsail.com","","false"
 "52.65.50.60","*.aeroadapt.com","","","","","*.aeroadapt.com","","false"

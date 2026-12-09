@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "54.204.79.203","learn.5f739470371bd.use1.prod-02.core.blackboard.com","","","","","learn.5f739470371bd.use1.prod-02.core.blackboard.com|*.blackboard.com","","false"
 "54.204.79.207","kube-apiserver","","","","","95c15aead331e2088f9cd0788aae5981.gr7.us-east-1.eks.amazonaws.com|ip-172-16-178-30.ec2.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.119.45.220|172.16.178.30","false"
 "54.204.79.208","app.guavion.com","","","","","app.guavion.com","","false"

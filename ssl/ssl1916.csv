@@ -1,6 +1,7 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "56.228.96.80","*.meet.mmg.fi","","","","","*.meet.mmg.fi|meet.mmg.fi","","false"
 "56.228.96.32","develop.koerapp.com","","","","","develop.koerapp.com|*.develop.koerapp.com","","false"
 "56.228.96.91","dev.aimopark.io","","","","","dev.aimopark.io|*.dev.aimopark.io","","false"
