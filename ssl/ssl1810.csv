@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "18.211.162.194","*.ecomm.cencosud.com","","","","","*.ecomm.cencosud.com|*.santaisabel.cl|*.smdigital.cl|jumboprime.cl|*.cencosud.cl|*.easy.cl|*.jumbo.cl|*.jumboprime.cl|*.aws.paris.cl|*.avisayretira.cl|*.paris.cl","","false"
 "18.211.162.196","iad.alpha-1.internal.stratum.mantle.bedrock.aws.dev","","","","","iad.alpha-1.internal.stratum.mantle.bedrock.aws.dev|*.bedrock-mantle-beta-alpha-1.us-east-1.vpce.amazonaws.com","","false"
 "18.211.162.202","*.recaudo.openpay.co","","","","","*.recaudo.openpay.co","","false"

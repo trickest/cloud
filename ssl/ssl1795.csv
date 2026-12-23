@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "18.214.38.81","*.vwdigital.com.ar","VOLKSWAGEN ARGENTINA S.A.","AR","General Pacheco","","*.vwdigital.com.ar|vwdigital.com.ar","","false"
 "18.214.38.85","kube-apiserver","","","","","kubernetes.default.svc.cluster.local|kubernetes.default.svc|kubernetes.default|kubernetes|localhost|konnectivity|konnectivity.kube-system|konnectivity.kube-system.svc|konnectivity.kube-system.svc.cluster.local|*.nih5pykrpt0ybehroa1w.loft-894fb963-61e8-48ac-a4b6-e30742a520fc-org-v-nih5pyk-4a54db1.nodes.vcluster.com|*.nodes.vcluster.com|k8s-loft894f-nih5pykr-9faf0cf325-45f302c0ef03a950.elb.us-east-1.amazonaws.com|my-host.com|nih5pykrpt0ybehroa1w|nih5pykrpt0ybehroa1w.loft-894fb963-61e8-48ac-a4b6-e30742a520fc-org-v-nih5pyk-4a54db1|nih5pykrpt0ybehroa1w.mks.boostrun.com","127.0.0.1|10.100.139.162|10.96.0.1|172.20.129.47","false"
 "18.214.38.88","app.sketcheck.com","","","","","app.sketcheck.com","","false"

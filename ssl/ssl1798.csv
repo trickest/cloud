@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "18.215.10.14","*.biapp.cl","","","","","*.biapp.cl|biapp.cl","","false"
 "18.215.10.15","kube-apiserver","","","","","8069caa543e925c1b0c5193edc4a5eba.gr7.us-east-1.eks.amazonaws.com|ip-172-16-107-181.ec2.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","172.20.0.1|10.0.195.132|172.16.107.181","false"
 "18.215.10.22","evv-hangfire.therahub.io","","","","","evv-hangfire.therahub.io|therahub.io|*.therahub.io|*.evv-api.therahub.io|evv-api.therahub.io|*.evv-hangfire.therahub.io","","false"

@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "98.95.196.30","stg-player-init.hyprmx.com","","","","","stg-player-init.hyprmx.com|stg-player-init.b.hyprmx.com|stg-live.a.hyprmx.com|stg-player-init.a.hyprmx.com|*.hyprmx.com|stg-live.b.hyprmx.com|stg-live.hyprmx.com","","false"
 "98.95.196.37","*.pivot-staging.pushnami.net","","","","","*.pivot-staging.pushnami.net","","false"
 "98.95.196.38","pexa-co-uk.v-8-0-0.staticlyproject.com","","","","","pexa-co-uk.v-8-0-0.staticlyproject.com|*.pexa-co-uk.v-8-0-0.staticlyproject.com|*.cms.pexa-co-uk.v-8-0-0.staticlyproject.com|*.preview.pexa-co-uk.v-8-0-0.staticlyproject.com|*.static.pexa-co-uk.v-8-0-0.staticlyproject.com","","false"

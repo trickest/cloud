@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "100.22.255.166","kube-apiserver","","","","","b257275146f66da9d2927674dd28fa79.gr7.us-west-2.eks.amazonaws.com|ip-10-0-114-246.us-west-2.compute.internal|kubernetes|kubernetes.default|kubernetes.default.svc|kubernetes.default.svc.cluster.local","10.100.0.1|100.64.168.9|10.0.114.246","false"
 "100.22.255.167","wildcard.prod.getty1.net","","","","","wildcard.prod.getty1.net|*.prod.getty1.net","","false"
 "100.22.255.170","stg.admin-api.nvaf.nvidia.com","","","","","stg.admin-api.nvaf.nvidia.com","","false"

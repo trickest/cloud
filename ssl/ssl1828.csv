@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "98.95.75.179","*.de-iot.io","","","","","*.de-iot.io","","false"
 "98.95.75.189","*.us-east-1.es.amazonaws.com","","","","","*.us-east-1.es.amazonaws.com","","false"
 "98.95.75.190","*.stagingdl.connect.schoolstatus.com","","","","","*.stagingdl.connect.schoolstatus.com","","false"

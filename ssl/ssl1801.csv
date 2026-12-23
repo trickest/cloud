@@ -1,4 +1,5 @@
 IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
+IP Address,Common Name,Organization,Country,Locality,Province,Subject Alternative DNS Name,Subject Alternative IP address,Self-signed
 "18.208.60.68","www.clearcontext.com","","","","","www.clearcontext.com","","false"
 "18.208.60.73","*.epsilonagilityloyalty.com","","","","","*.epsilonagilityloyalty.com","","false"
 "18.208.60.86","*.us-east-1.cloudsearch.amazonaws.com","","","","","*.us-east-1.cloudsearch.amazonaws.com","","false"
